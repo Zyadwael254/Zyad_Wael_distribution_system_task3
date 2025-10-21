@@ -8,3 +8,9 @@ The application is fully dockerized, built into a Docker image, and pushed to Do
 1. Build the Docker image:
    ```bash
    docker build -t zyad-go-api .
+
+
+
+###docker hub link
+https://hub.docker.com/r/zyaddeif/zyad-go-api
+
